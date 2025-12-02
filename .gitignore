@@ -1,0 +1,11 @@
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Python / FastAPI
+social_app/__pycache__/
+social_app/*.pyc
+social_app/venv/
+social_app/.env
+social_app/uploads/
