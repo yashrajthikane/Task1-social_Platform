@@ -8,9 +8,7 @@ from sqlalchemy.orm import Session
 import models
 from database import get_db
 
-SECRET_KEY = "9fb218c39df24a679bc3e4b44f29bb8d1d8eabd356e2a45012b6ebcbf75cc0d1"
-ALGORITHM = "HS256"
-ACCESS_TOKEN_EXPIRE_MINUTES = 60
+
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="login")
 
